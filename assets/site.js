@@ -5,7 +5,7 @@
   document.documentElement.classList.add('js');
 
   var menu = document.querySelector('.menu'), nav = document.getElementById('nav');
-  menu.addEventListener('click', function () {
+  if (menu) menu.addEventListener('click', function () {
     menu.setAttribute('aria-expanded', String(nav.classList.toggle('open')));
   });
 
